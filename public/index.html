@@ -242,16 +242,16 @@ p{margin:0}a{color:inherit}
 .ibh b{font:600 20px/1 Newsreader,Georgia,serif;color:#f7f2e7}
 .live{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#e3c172}
 .live::before{content:"";width:8px;height:8px;border-radius:50%;background:#3ccf7a;box-shadow:0 0 0 4px rgba(60,207,122,.22)}
-.lead{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:2px 12px;align-items:center;background:#f8f5ee;color:#0c1a33;border-radius:16px;padding:13px 16px;margin-top:10px}
-.lead .av{grid-row:1/3;width:42px;height:42px;border-radius:50%;background:#13284d;color:#e3c172;display:grid;place-items:center;font-size:14px;font-weight:600}
-.lead b{grid-column:2;font-size:16px}
-.lead .tm{grid-column:3;grid-row:1;font-size:13px;color:#5b6684;white-space:nowrap}
-.lead small{grid-column:2;grid-row:2;font-size:13.5px;color:#4e5567}
-.lead .go{grid-column:3;grid-row:2;justify-self:end;font-size:13px;font-weight:600;color:#0a1a35;background:linear-gradient(180deg,#f1d58a,#c8973f);border-radius:999px;padding:4px 12px}
-.lead.nw{box-shadow:0 0 0 2px #c8973f}
+.lcard{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:2px 12px;align-items:center;background:#f8f5ee;color:#0c1a33;border-radius:16px;padding:13px 16px;margin-top:10px}
+.lcard .av{grid-row:1/3;width:42px;height:42px;border-radius:50%;background:#13284d;color:#e3c172;display:grid;place-items:center;font-size:14px;font-weight:600}
+.lcard b{grid-column:2;font-size:16px}
+.lcard .tm{grid-column:3;grid-row:1;font-size:13px;color:#5b6684;white-space:nowrap}
+.lcard small{grid-column:2;grid-row:2;font-size:13.5px;color:#4e5567}
+.lcard .go{grid-column:3;grid-row:2;justify-self:end;font-size:13px;font-weight:600;color:#0a1a35;background:linear-gradient(180deg,#f1d58a,#c8973f);border-radius:999px;padding:4px 12px}
+.lcard.nw{box-shadow:0 0 0 2px #c8973f}
 .inote{text-align:center;font-size:13px;color:var(--mute);margin-top:12px}
 @media(max-width:900px){.lgrid{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:420px){.lead{padding:12px}.lead small{font-size:13px}}
+@media(max-width:420px){.lcard{padding:12px}.lcard small{font-size:13px}}
 </style>
 <section class="band sur" id="leads" aria-labelledby="leadst">
   <div class="wrap lgrid">
@@ -268,10 +268,10 @@ p{margin:0}a{color:inherit}
     <div>
       <div class="inbox" role="img" aria-label="Illustration of new inbound leads arriving for a Fides agent">
         <div class="ibh"><b>Inbound leads</b><span class="live">Live</span></div>
-        <div class="lead nw"><span class="av">DR</span><b>Dana R.</b><span class="tm">Just now</span><small>Mortgage protection, requested a call</small><span class="go">Call</span></div>
-        <div class="lead"><span class="av">MT</span><b>Marcus T.</b><span class="tm">4 min ago</span><small>Final expense, asked for a quote</small><span class="go">Call</span></div>
-        <div class="lead"><span class="av">PK</span><b>Priya K.</b><span class="tm">12 min ago</span><small>Term life, call after 5 PM</small><span class="go">Call</span></div>
-        <div class="lead"><span class="av">JW</span><b>James W.</b><span class="tm">26 min ago</span><small>Indexed universal life, wants info</small><span class="go">Call</span></div>
+        <div class="lcard nw"><span class="av">DR</span><b>Dana R.</b><span class="tm">Just now</span><small>Mortgage protection, requested a call</small><span class="go">Call</span></div>
+        <div class="lcard"><span class="av">MT</span><b>Marcus T.</b><span class="tm">4 min ago</span><small>Final expense, asked for a quote</small><span class="go">Call</span></div>
+        <div class="lcard"><span class="av">PK</span><b>Priya K.</b><span class="tm">12 min ago</span><small>Term life, call after 5 PM</small><span class="go">Call</span></div>
+        <div class="lcard"><span class="av">JW</span><b>James W.</b><span class="tm">26 min ago</span><small>Indexed universal life, wants info</small><span class="go">Call</span></div>
       </div>
       <p class="inote">Illustration with sample names.</p>
     </div>
