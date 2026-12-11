@@ -1,0 +1,8 @@
+{
+  // Cloudflare Workers static site for fidesinsurancegroup.com
+  "name": "fides-website",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./public"
+  }
+}
