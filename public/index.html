@@ -676,6 +676,9 @@ p{margin:0}a{color:inherit}
   /* Lead form: paste your Supabase Project URL and publishable key (sb_publishable_...) or legacy anon key to go live. Never the secret key. */
   const SUPABASE_URL = "https://wzpbrznvrqaupuiedkpa.supabase.co";
   const SUPABASE_ANON_KEY = "sb_publishable_rjIsDkhRvUYo-9Dwh3Tiwg_6x6AeJ2O";
+  /* Web3Forms emails every application to the inbox set on web3forms.com. */
+  const WEB3FORMS_KEY = "37275468-697a-49c0-83ed-c0db1ea89fdb";
+  const INTEREST = { new: "Getting started", agent: "Getting contracted", builder: "Building an agency" };
 
   const states = "AL Alabama|AK Alaska|AZ Arizona|AR Arkansas|CA California|CO Colorado|CT Connecticut|DE Delaware|DC District of Columbia|FL Florida|GA Georgia|HI Hawaii|ID Idaho|IL Illinois|IN Indiana|IA Iowa|KS Kansas|KY Kentucky|LA Louisiana|ME Maine|MD Maryland|MA Massachusetts|MI Michigan|MN Minnesota|MS Mississippi|MO Missouri|MT Montana|NE Nebraska|NV Nevada|NH New Hampshire|NJ New Jersey|NM New Mexico|NY New York|NC North Carolina|ND North Dakota|OH Ohio|OK Oklahoma|OR Oregon|PA Pennsylvania|RI Rhode Island|SC South Carolina|SD South Dakota|TN Tennessee|TX Texas|UT Utah|VT Vermont|VA Virginia|WA Washington|WV West Virginia|WI Wisconsin|WY Wyoming".split('|');
   const sel = document.getElementById('f-state');
@@ -722,18 +725,35 @@ p{margin:0}a{color:inherit}
       state: d.state, license_status: d.license, interest: d.interest || null,
       message: (d.msg || '').trim() || null, consent: d.consent === 'on'
     };
-    if (!SUPABASE_URL || !SUPABASE_ANON_KEY) { say("This form isn't connected yet, so nothing was sent. Add the Supabase keys to go live.", true); return; }
     btn.disabled = true; btn.textContent = 'Sending…'; say('');
-    try {
-      const r = await fetch(`${SUPABASE_URL}/rest/v1/fides_leads`, {
-        method: 'POST',
-        headers: Object.assign({ apikey: SUPABASE_ANON_KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, SUPABASE_ANON_KEY.startsWith('sb_') ? {} : { Authorization: `Bearer ${SUPABASE_ANON_KEY}` }),
-        body: JSON.stringify(row)
-      });
-      if (!r.ok) throw new Error(String(r.status));
+    const toSupabase = SUPABASE_URL && SUPABASE_ANON_KEY ? fetch(`${SUPABASE_URL}/rest/v1/fides_leads`, {
+      method: 'POST',
+      headers: Object.assign({ apikey: SUPABASE_ANON_KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, SUPABASE_ANON_KEY.startsWith('sb_') ? {} : { Authorization: `Bearer ${SUPABASE_ANON_KEY}` }),
+      body: JSON.stringify(row)
+    }).then(r => { if (!r.ok) throw new Error('supabase ' + r.status); }) : Promise.reject(new Error('supabase not set'));
+    const toEmail = WEB3FORMS_KEY ? fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({
+        access_key: WEB3FORMS_KEY,
+        subject: `New Fides application: ${row.first_name} ${row.last_name} (${row.state})`,
+        from_name: 'Fides website',
+        replyto: row.email,
+        'Name': `${row.first_name} ${row.last_name}`,
+        'Email': row.email,
+        'Mobile phone': row.phone,
+        'State': row.state,
+        'License status': row.license_status,
+        'Interested in': INTEREST[row.interest] || 'Not specified',
+        'Message': row.message || '(none)',
+        'Consent to calls, texts and emails': row.consent ? 'Yes' : 'No'
+      })
+    }).then(r => r.json()).then(j => { if (!j.success) throw new Error('web3forms ' + (j.message || 'failed')); }) : Promise.reject(new Error('web3forms not set'));
+    const results = await Promise.allSettled([toSupabase, toEmail]);
+    if (results.some(x => x.status === 'fulfilled')) {
       form.hidden = true; done.hidden = false; done.focus();
-    } catch (err) {
-      say('Something went wrong and your application was not sent. Please try again or email info@fidesinsurancegroup.com.', true);
+    } else {
+      say('Something went wrong and your application was not sent. Please try again, call (910) 508-5209 or email info@fidesinsurancegroup.com.', true);
       btn.disabled = false; btn.textContent = 'Submit application';
     }
   });
