@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fides Insurance Group (FIG) | IMO for Life Insurance Agents</title>
-<meta name="claude:search" content="A complete recruiting website for an independent marketing organization (IMO) and life insurance brokerage. Visitors see why agents join, meet the founder, learn about inbound leads and that agents own their contract, follow the path from licensing to owning an agency, browse products and the agent app, read common questions and apply through a form. A rolling strip shows the logos of the carriers Fides works with. Navy and metallic gold, with a hall of gold Ionic columns in the hero, a laurel-and-column badge and a certificate of ownership, in the style of a private bank.">
+<meta name="claude:search" content="A complete recruiting website for an independent marketing organization (IMO) and life insurance brokerage. Visitors see why agents join, meet the founder, learn about inbound leads and that agents own their contract, follow the path from licensing to owning an agency, compare their current IMO with a checklist, see a week-by-week first 30 days, browse products and the agent app, read common questions and apply through a form. A website chat answers common questions. Separate pages cover carriers, getting licensed and agency builders. A rolling strip shows the logos of the carriers Fides works with. Navy and metallic gold, with a hall of gold Ionic columns in the hero, a laurel-and-column badge and a certificate of ownership, in the style of a private bank.">
 <meta name="description" content="Fides Insurance Group (FIG) is an IMO for life and annuity agents. Own your contract, get inbound leads, contract with 15 top carriers and get real training.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="artifact-thumbnail" href="og-image.jpg">
@@ -31,35 +31,10 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23c8973f'/%3E%3Ccircle cx='32' cy='32' r='27.5' fill='%230a1a35'/%3E%3Cg fill='%23e3c172'%3E%3Crect x='19' y='15' width='26' height='3.5' rx='1'/%3E%3Ccircle cx='21' cy='21' r='3.4'/%3E%3Ccircle cx='43' cy='21' r='3.4'/%3E%3Crect x='22' y='18.5' width='20' height='4' rx='2'/%3E%3Crect x='24' y='24' width='16' height='21'/%3E%3Crect x='20' y='45' width='24' height='4' rx='1'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="site.css">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet">
-<style>
-/* VOICE  occasion: a private bank's confidence aimed at agents choosing an IMO; calm, exact, no hype
-   IDEA   the temple of Fides, Roman goddess of good faith: gold Ionic columns, laurel, an engraved certificate
-   PICTURE hero: a hall of gold Ionic columns receding into light; later a certificate of ownership
-   COLOUR brand navy #0a1a35 bands, white and warm ivory grounds, metallic gold for the mark, numbers and actions
-   TYPE   Cinzel for the wordmark and hero line, Newsreader 600 headings, Instrument Sans text
-   LAYOUT hero: copy left over the colonnade bleeding right, stats band under it; phone: title, colonnade, copy */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1020);--ink:light-dark(#0c1a33,#ede8dd);--mute:light-dark(#4e5567,#aab1c0);--navy:light-dark(#0a1a35,#0d1a36);--navyd:light-dark(#071328,#060c1a);--lapt:light-dark(#13284d,#d9b968);--sur:light-dark(#f7f3ea,#0f172b);--line:light-dark(#e4dccb,#27314b);--card:light-dark(#fff,#111a30);--gold:#c8973f;--goldl:#e3c172;--ivory:#f7f2e7}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}.defs{position:absolute;width:0;height:0;overflow:hidden}
-html{scroll-padding-top:84px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Newsreader,Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.02em;line-height:1.06;text-wrap:balance;margin:0}
-h2{font-size:clamp(32px,3.6vw,48px)}h3{font-size:22px;line-height:1.2;letter-spacing:-.01em}
-p{margin:0}a{color:inherit}
-.band{padding-block:clamp(64px,8vw,112px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1240px;margin-inline:auto}.navy{background:var(--navy);color:var(--ivory)}.sur{background:var(--sur)}
-.lede{font-size:clamp(17px,1.4vw,19px);color:var(--mute);max-width:62ch;margin-top:18px}.navy .lede{color:rgba(247,242,231,.82)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:999px;font:600 16px/1 "Instrument Sans",system-ui,sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap}
-.btn-a{background:linear-gradient(180deg,#f1d58a,#c8973f 58%,#b3842f);color:#0a1a35;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 1px 2px rgba(10,26,53,.25)}.btn-a:hover{background:linear-gradient(180deg,#f6e0a3,#d4a64e 58%,#bd8c34)}
-.btn-o{border-color:rgba(227,193,114,.65);color:var(--ivory)}.btn-o:hover{background:rgba(227,193,114,.12)}
-.ic{flex:none;width:52px;height:52px;border-radius:50%;background:#0a1a35;display:grid;place-items:center;box-shadow:inset 0 0 0 1.5px #c8973f}.ic svg,.ck svg{width:24px;height:24px;fill:none;stroke:#e3c172;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-:focus-visible{outline:3px solid var(--lapt);outline-offset:3px}.navy :focus-visible,.top :focus-visible,.util :focus-visible,.foot :focus-visible,.hero :focus-visible{outline-color:#e3c172}
-@media(max-width:600px){.band{padding-block:56px}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
 </head>
-<body>
+<body data-page="home">
 <svg class="defs" aria-hidden="true" focusable="false"><defs>
   <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5f1c"/><stop offset=".28" stop-color="#f3d98b"/><stop offset=".56" stop-color="#c8973f"/><stop offset="1" stop-color="#7a5418"/></linearGradient>
   <linearGradient id="goldv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e0a0"/><stop offset=".5" stop-color="#c8973f"/><stop offset="1" stop-color="#8a5f1c"/></linearGradient>
@@ -108,43 +83,6 @@ p{margin:0}a{color:inherit}
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
 </defs></svg>
 
-<style>
-.skip{position:absolute;left:12px;top:-64px;z-index:60;background:#e3c172;color:#0a1a35;padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none}.skip:focus{top:12px}
-.util{background:#050e22;color:rgba(247,242,231,.72);font-size:14px;padding-inline:max(5vw,16px)}
-.util .wrap{display:flex;align-items:center;gap:16px;min-height:40px}
-.util nav{display:flex;gap:22px;margin-left:auto}
-.util a{color:#efe7d6;text-decoration:none;white-space:nowrap}.util a:hover{text-decoration:underline;text-underline-offset:4px}
-.top{position:sticky;top:0;z-index:40;background:var(--navy);color:var(--ivory);border-bottom:1px solid rgba(200,151,63,.3);padding-inline:max(5vw,16px)}
-.nav{display:flex;align-items:center;gap:28px;min-height:76px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;white-space:nowrap}
-.bdg{flex:none;display:block}
-.wm{display:grid;justify-items:center;line-height:1;font-family:Cinzel,"Trajan Pro",Georgia,serif}
-.wm b{font-size:27px;font-weight:600;letter-spacing:.09em;padding-left:.09em;background:linear-gradient(180deg,#f6e0a0,#d3a54c 60%,#b3842f);-webkit-background-clip:text;background-clip:text;color:transparent}
-.wm small{display:flex;align-items:center;gap:6px;margin-top:5px;font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#efe7d6}
-.wm small::before,.wm small::after{content:"";width:12px;height:1px;background:#c8973f}
-.links{display:flex;gap:24px;margin-left:auto;font-size:15px}
-.links a{flex:none;text-decoration:none;opacity:.9;padding:12px 0;white-space:nowrap}
-.links a:hover{opacity:1;color:#e3c172}
-.links .ml{display:none}
-.top .btn{min-height:44px;padding:0 20px;font-size:15px}
-.mbtn{display:none}
-@media(max-width:1100px){
-.util{display:none}
-.nav{gap:12px;min-height:68px}
-.brand{margin-right:auto}
-.mbtn{display:inline-grid;place-content:center;gap:5px;flex:none;width:46px;height:46px;border-radius:12px;border:1px solid rgba(200,151,63,.5);background:transparent;cursor:pointer}
-.mbtn i{display:block;width:20px;height:2px;border-radius:1px;background:#efe7d6;transition:transform .2s,opacity .2s}
-.top.open .mbtn i:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.top.open .mbtn i:nth-child(2){opacity:0}
-.top.open .mbtn i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.links{position:absolute;left:0;right:0;top:100%;display:none;flex-direction:column;gap:0;margin:0;padding:6px max(5vw,16px) 22px;background:#0a1a35;border-bottom:1px solid rgba(200,151,63,.35);box-shadow:0 28px 40px -16px rgba(0,0,0,.55);max-height:calc(100svh - 68px);overflow-y:auto}
-.top.open .links{display:flex}
-.links a{padding:15px 2px;font-size:18px;border-bottom:1px solid rgba(255,255,255,.08);opacity:1}
-.links .ml{display:block;font-size:16px;color:#e3c172;border-bottom:0;padding:14px 2px 0}
-}
-@media(max-width:600px){.top .bdg{width:40px;height:40px}.brand{gap:10px}.wm b{font-size:22px}.wm small{font-size:9.5px;letter-spacing:.12em;gap:5px}.wm small::before,.wm small::after{width:8px}.top .btn{padding:0 16px;min-height:42px}}
-@media(max-width:374px){.top .btn{display:none}}
-</style>
 <a class="skip" href="#main">Skip to content</a>
 <div class="util">
   <div class="wrap">
@@ -155,30 +93,13 @@ p{margin:0}a{color:inherit}
 <header class="top" id="hdr">
   <div class="wrap nav">
     <a class="brand" href="#top" aria-label="Fides Insurance Group, home"><svg class="bdg" viewBox="0 0 200 200" width="48" height="48" aria-hidden="true"><use href="#badge"/></svg><span class="wm"><b>FIDES</b><small>Insurance Group</small></span></a>
-    <nav class="links" id="menu" aria-label="Main"><a href="#about">About</a><a href="#why">Why Fides</a><a href="#leads">Leads</a><a href="#own">Ownership</a><a href="#path">The path</a><a href="#products">Products</a><a href="#faq">FAQ</a><a class="ml" href="tel:+19105085209">Call (910) 508-5209</a><a class="ml" href="https://big-pace-ledger.com">Agent login</a><a class="ml" href="mailto:info@fidesinsurancegroup.com">info@fidesinsurancegroup.com</a></nav>
+    <nav class="links" id="menu" aria-label="Main"><a href="#about">About</a><a href="#why">Why Fides</a><a href="#leads">Leads</a><a href="carriers.html">Carriers</a><a href="get-licensed.html">Get licensed</a><a href="agency-builders.html">Agency builders</a><a href="#faq">FAQ</a><a class="ml" href="tel:+19105085209">Call (910) 508-5209</a><a class="ml" href="https://big-pace-ledger.com">Agent login</a><a class="ml" href="mailto:info@fidesinsurancegroup.com">info@fidesinsurancegroup.com</a></nav>
     <a class="btn btn-a" href="#apply">Apply now</a>
     <button class="mbtn" type="button" id="mbtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i></i><i></i><i></i></button>
   </div>
 </header>
 <main id="main">
 
-<style>
-.hero{position:relative;overflow:hidden;background:radial-gradient(70% 90% at 78% 45%,#16305f 0,#0a1a35 62%);color:var(--ivory);padding:clamp(56px,7vw,104px) max(5vw,16px) clamp(56px,6vw,88px)}
-.hin{display:grid;grid-template-columns:minmax(0,600px);grid-template-areas:"t" "c";min-height:min(560px,64vh);align-content:center}
-.hero h1{grid-area:t;position:relative;z-index:1;font:600 clamp(40px,5.4vw,70px)/1.06 Cinzel,"Trajan Pro",Georgia,serif;letter-spacing:.01em;text-transform:uppercase}
-.hcopy{grid-area:c;position:relative;z-index:1}
-.hero .lede{color:rgba(247,242,231,.86);margin-top:24px;max-width:52ch}
-.checks{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px;font-size:16px}
-.checks li{display:flex;gap:10px;align-items:flex-start}
-.ck{flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid #c8973f;display:grid;place-items:center;margin-top:1px}.ck svg{width:14px;height:14px;stroke-width:2.4}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.hscene{grid-area:a;position:absolute;top:0;right:0;bottom:0;width:64%}
-.hscene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.hscene::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a1a35 0,rgba(10,26,53,.75) 22%,rgba(10,26,53,0) 52%),linear-gradient(0deg,rgba(10,26,53,.6),rgba(10,26,53,0) 30%)}
-@media(min-width:901px) and (max-width:1240px){.hin{grid-template-columns:minmax(0,500px)}.hscene{width:54%}}
-@media(max-width:900px){.hin{grid-template-areas:"t" "a" "c";min-height:0}.hscene{position:relative;width:auto;height:min(64vw,340px);margin:28px calc(-1*max(5vw,16px)) 0}.hscene::after{background:linear-gradient(0deg,#0a1a35,rgba(10,26,53,0) 35%),linear-gradient(180deg,#0a1a35,rgba(10,26,53,0) 20%)}}
-@media(max-width:520px){.checks{grid-template-columns:minmax(0,1fr)}.ctas .btn{flex:1 1 100%}}
-</style>
 <section class="hero" id="top">
   <div class="wrap hin">
     <h1>Build a business you own.</h1>
@@ -196,14 +117,6 @@ p{margin:0}a{color:inherit}
   </div>
 </section>
 
-<style>
-.stats{background:#081631;color:var(--ivory);border-top:1px solid rgba(200,151,63,.35);border-bottom:1px solid rgba(200,151,63,.35);padding:clamp(28px,3.5vw,44px) max(5vw,16px)}
-.sg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-.sg div{padding:4px clamp(12px,2vw,32px);border-left:1px solid rgba(200,151,63,.3)}.sg div:first-child{border-left:0;padding-left:0}
-.sg b{display:block;font:600 clamp(34px,3.6vw,50px)/1 Newsreader,Georgia,serif;letter-spacing:-.02em;white-space:nowrap;background:linear-gradient(180deg,#f6e0a0,#c8973f);-webkit-background-clip:text;background-clip:text;color:transparent}
-.sg span{display:block;margin-top:10px;font-size:15px;color:rgba(247,242,231,.78);max-width:24ch}
-@media(max-width:760px){.sg{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}.sg div:nth-child(3){border-left:0;padding-left:0}}
-</style>
 <section class="stats" aria-label="Fides at a glance">
   <div class="wrap sg">
     <div><b>15 years</b><span>Our founder's experience in the insurance industry</span></div>
@@ -213,51 +126,13 @@ p{margin:0}a{color:inherit}
   </div>
 </section>
 
-<style>
-.carriers{background:#fff;color:#4e5567;padding:clamp(30px,3.5vw,44px) 0 clamp(20px,2.5vw,28px);border-bottom:1px solid #e4dccb}
-.carriers .cl{text-align:center;font-size:15px;margin:0 16px 24px}
-.marq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
-.trk{display:flex;align-items:center;gap:clamp(44px,5vw,72px);width:max-content;list-style:none;margin:0;padding:4px 0 4px clamp(44px,5vw,72px);animation:roll 80s linear infinite}
-.trk li{flex:none}.trk img{display:block;max-width:none}
-.marq:hover .trk,.trk.paused{animation-play-state:paused}
-@keyframes roll{to{transform:translateX(-50%)}}
-.mqb{display:block;margin:12px auto 0;min-height:44px;padding:0 16px;background:none;border:0;font:500 14px/1 "Instrument Sans",system-ui,sans-serif;color:#4e5567;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
-.mqb:focus-visible{outline:3px solid #13284d}
-@media (prefers-reduced-motion:reduce){.marq{-webkit-mask-image:none;mask-image:none}.trk{flex-wrap:wrap;justify-content:center;width:auto;padding:0 16px;row-gap:28px}.trk li[aria-hidden]{display:none}.mqb{display:none}}
-@media(max-width:600px){.trk{zoom:.8}}
-</style>
 <section class="carriers" aria-labelledby="carrt">
   <p class="cl" id="carrt">Contracted with carriers including</p>
-  <div class="marq"><ul class="trk" id="trk"><li><img decoding="async" src="carriers/allianz.webp" alt="Allianz" width="157" height="41"></li><li><img decoding="async" src="carriers/nationwide.webp" alt="Nationwide" width="128" height="50"></li><li><img decoding="async" src="carriers/athene.webp" alt="Athene" width="180" height="33"></li><li><img decoding="async" src="carriers/corebridge-financial.webp" alt="Corebridge Financial" width="138" height="47"></li><li><img decoding="async" src="carriers/fandg-annuities-and-life.webp" alt="F&amp;G Annuities &amp; Life" width="68" height="58"></li><li><img decoding="async" src="carriers/aflac.webp" alt="Aflac" width="140" height="46"></li><li><img decoding="async" src="carriers/american-amicable.webp" alt="American Amicable" width="142" height="45"></li><li><img decoding="async" src="carriers/royal-neighbors-of-america.webp" alt="Royal Neighbors of America" width="57" height="58"></li><li><img decoding="async" src="carriers/fidelity-life.webp" alt="Fidelity Life" width="180" height="35"></li><li><img decoding="async" src="carriers/instabrain.webp" alt="InstaBrain" width="166" height="39"></li><li><img decoding="async" src="carriers/guarantee-trust-life.webp" alt="Guarantee Trust Life" width="173" height="37"></li><li><img decoding="async" src="carriers/cica-life-citizens.webp" alt="CICA Life (Citizens)" width="171" height="37"></li><li><img decoding="async" src="carriers/mountain-life.webp" alt="Mountain Life" width="93" height="58"></li><li><img decoding="async" src="carriers/talcott-financial-group.webp" alt="Talcott Financial Group" width="149" height="43"></li><li><img decoding="async" src="carriers/newbridge-life.webp" alt="NewBridge Life" width="174" height="37"></li></ul></div>
+  <div class="marq"><ul class="trk" id="trk"><li><a href="carriers.html#allianz"><img decoding="async" src="carriers/allianz.webp" alt="Allianz" width="157" height="41"></a></li><li><a href="carriers.html#nationwide"><img decoding="async" src="carriers/nationwide.webp" alt="Nationwide" width="128" height="50"></a></li><li><a href="carriers.html#athene"><img decoding="async" src="carriers/athene.webp" alt="Athene" width="180" height="33"></a></li><li><a href="carriers.html#corebridge-financial"><img decoding="async" src="carriers/corebridge-financial.webp" alt="Corebridge Financial" width="138" height="47"></a></li><li><a href="carriers.html#fandg"><img decoding="async" src="carriers/fandg-annuities-and-life.webp" alt="F&amp;G Annuities &amp; Life" width="68" height="58"></a></li><li><a href="carriers.html#aflac"><img decoding="async" src="carriers/aflac.webp" alt="Aflac" width="140" height="46"></a></li><li><a href="carriers.html#american-amicable"><img decoding="async" src="carriers/american-amicable.webp" alt="American Amicable" width="142" height="45"></a></li><li><a href="carriers.html#royal-neighbors"><img decoding="async" src="carriers/royal-neighbors-of-america.webp" alt="Royal Neighbors of America" width="57" height="58"></a></li><li><a href="carriers.html#fidelity-life"><img decoding="async" src="carriers/fidelity-life.webp" alt="Fidelity Life" width="180" height="35"></a></li><li><a href="carriers.html#instabrain"><img decoding="async" src="carriers/instabrain.webp" alt="InstaBrain" width="166" height="39"></a></li><li><a href="carriers.html#guarantee-trust-life"><img decoding="async" src="carriers/guarantee-trust-life.webp" alt="Guarantee Trust Life" width="173" height="37"></a></li><li><a href="carriers.html#cica-life"><img decoding="async" src="carriers/cica-life-citizens.webp" alt="CICA Life (Citizens)" width="171" height="37"></a></li><li><a href="carriers.html#mountain-life"><img decoding="async" src="carriers/mountain-life.webp" alt="Mountain Life" width="93" height="58"></a></li><li><a href="carriers.html#talcott"><img decoding="async" src="carriers/talcott-financial-group.webp" alt="Talcott Financial Group" width="149" height="43"></a></li><li><a href="carriers.html#newbridge-life"><img decoding="async" src="carriers/newbridge-life.webp" alt="NewBridge Life" width="174" height="37"></a></li></ul></div>
   <button class="mqb" type="button" id="mqb" aria-pressed="false" aria-controls="trk">Pause</button>
+  <a class="clink" href="carriers.html">See every carrier and what you can write →</a>
 </section>
 
-<style>
-.lgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:center}
-.lpts{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:20px}
-.lpts li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:center}
-.lpts b{display:block;font:600 21px/1.2 Newsreader,Georgia,serif;letter-spacing:-.01em}
-.lpts span:not(.ic){display:block;margin-top:3px;color:var(--mute);font-size:16px}
-.lcta{margin-top:30px}
-.camp{margin-top:26px;background:var(--card);border:1px solid #c8973f;border-radius:16px;padding:18px 20px}
-.camp b{display:block;font:600 21px/1.2 Newsreader,Georgia,serif;letter-spacing:-.01em}
-.camp p{margin-top:6px;color:var(--mute);font-size:16px}
-.inbox{background:#0a1a35;border:1px solid rgba(200,151,63,.4);border-radius:24px;padding:20px;color:#efe7d6;box-shadow:0 44px 80px -40px rgba(10,26,53,.65)}
-.ibh{display:flex;justify-content:space-between;align-items:center;padding:2px 4px 12px}
-.ibh b{font:600 20px/1 Newsreader,Georgia,serif;color:#f7f2e7}
-.live{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#e3c172}
-.live::before{content:"";width:8px;height:8px;border-radius:50%;background:#3ccf7a;box-shadow:0 0 0 4px rgba(60,207,122,.22)}
-.lcard{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:2px 12px;align-items:center;background:#f8f5ee;color:#0c1a33;border-radius:16px;padding:13px 16px;margin-top:10px}
-.lcard .av{grid-row:1/3;width:42px;height:42px;border-radius:50%;background:#13284d;color:#e3c172;display:grid;place-items:center;font-size:14px;font-weight:600}
-.lcard b{grid-column:2;font-size:16px}
-.lcard .tm{grid-column:3;grid-row:1;font-size:13px;color:#5b6684;white-space:nowrap}
-.lcard small{grid-column:2;grid-row:2;font-size:13.5px;color:#4e5567}
-.lcard .go{grid-column:3;grid-row:2;justify-self:end;font-size:13px;font-weight:600;color:#0a1a35;background:linear-gradient(180deg,#f1d58a,#c8973f);border-radius:999px;padding:4px 12px}
-.lcard.nw{box-shadow:0 0 0 2px #c8973f}
-.inote{text-align:center;font-size:13px;color:var(--mute);margin-top:12px}
-@media(max-width:900px){.lgrid{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:420px){.lcard{padding:12px}.lcard small{font-size:13px}}
-</style>
 <section class="band sur" id="leads" aria-labelledby="leadst">
   <div class="wrap lgrid">
     <div>
@@ -285,20 +160,6 @@ p{margin:0}a{color:inherit}
   </div>
 </section>
 
-<style>
-.wgrid{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(32px,5vw,88px);align-items:start}
-.whead{position:sticky;top:110px}
-.whead .btn{margin-top:28px}
-.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
-.feat div{display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 18px;padding:26px 0;border-top:1px solid var(--line)}
-.feat div:nth-child(-n+2){border-top:0;padding-top:4px}
-.feat .ic{grid-row:span 2}
-.feat h3{font-size:22px;align-self:center}
-.feat p{color:var(--mute);font-size:16px}
-.whead .btn-a{color:#0a1a35}
-@media(max-width:900px){.wgrid{grid-template-columns:minmax(0,1fr)}.whead{position:static}}
-@media(max-width:600px){.feat{grid-template-columns:minmax(0,1fr)}.feat div:nth-child(2){border-top:1px solid var(--line);padding-top:26px}}
-</style>
 <section class="band" id="why" aria-labelledby="whyt">
   <div class="wrap wgrid">
     <div class="whead">
@@ -317,24 +178,6 @@ p{margin:0}a{color:inherit}
   </div>
 </section>
 
-<style>
-.ogrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center}
-.owned{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:14px}
-.owned li{display:flex;gap:12px;align-items:flex-start;font-size:18px}
-.cert{position:relative;max-width:480px;width:100%;margin-inline:auto;transform:rotate(-2deg)}
-.cert::before{content:"";position:absolute;inset:0;background:#e6dcc6;border-radius:6px;transform:rotate(4.5deg);box-shadow:0 20px 40px -24px rgba(0,0,0,.6)}
-.cert-p{position:relative;background:#fbf7ee;color:#0c1a33;border-radius:6px;padding:14px;box-shadow:0 34px 70px -28px rgba(0,0,0,.7)}
-.cert-b{border:10px solid transparent;border-image:repeating-linear-gradient(45deg,#c8973f 0 1.5px,transparent 1.5px 5px) 10}
-.cert-c{border:1px solid #c8973f;margin:6px;padding:30px 24px 26px;text-align:center;display:grid;justify-items:center}
-.cert-c svg{width:92px;height:92px}
-.ct{font:600 clamp(21px,2.3vw,27px)/1.15 Cinzel,Georgia,serif;letter-spacing:.05em;text-transform:uppercase;margin-top:16px}
-.cs{font:600 13px/1 Cinzel,Georgia,serif;letter-spacing:.18em;text-transform:uppercase;color:#8a5f1c;margin-top:10px}
-.cb{font:italic 500 18px/1.45 Newsreader,Georgia,serif;max-width:30ch;margin-top:18px;color:#2a3350}
-.sig{display:grid;grid-template-columns:1fr 1fr;gap:28px;width:100%;margin-top:30px}
-.sig span{border-top:1px solid #0c1a33;padding-top:6px;font-size:13px;color:#4e5567}
-#own{overflow-x:clip}
-@media(max-width:900px){.ogrid{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section class="band navy" id="own" aria-labelledby="ownt">
   <div class="wrap ogrid">
     <div>
@@ -359,24 +202,36 @@ p{margin:0}a{color:inherit}
   </div>
 </section>
 
-<style>
-.agrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,88px);align-items:center}
-.fcard{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3vw,40px);display:grid;justify-items:center;text-align:center;box-shadow:0 24px 48px -32px rgba(10,26,53,.35)}
-.mono{width:min(100%,220px);height:auto;display:block}
-.fcard h3{font-size:30px;margin-top:18px}
-.fcard .role{color:var(--mute);margin-top:6px}
-.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;width:100%;margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}
-.facts b{display:block;font:600 clamp(34px,3.6vw,44px)/1 Newsreader,Georgia,serif;color:var(--lapt);letter-spacing:-.02em;white-space:nowrap}
-.facts span{display:block;font-size:14px;color:var(--mute);margin-top:8px}
-.story p{margin-top:16px;max-width:62ch}
-.story .lead{font-size:clamp(18px,1.5vw,20px)}
-.vals{list-style:none;margin:32px 0 0;padding:22px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 28px;border-top:1px solid var(--line)}
-.vals b{display:block;font:600 21px/1.2 Newsreader,Georgia,serif;color:var(--lapt)}
-.vals span{display:block;margin-top:4px;font-size:15.5px;color:var(--mute)}
-@media(max-width:860px){.agrid{grid-template-columns:minmax(0,1fr)}.fcard{max-width:460px;width:100%}}
-@media(max-width:600px){.mono{width:150px}.fcard h3{font-size:26px;margin-top:14px}}
-@media(max-width:560px){.vals{grid-template-columns:minmax(0,1fr)}}
-</style>
+<section class="band" id="compare" aria-labelledby="cmpt">
+  <div class="wrap cmpg">
+    <div>
+      <h2 id="cmpt">How does your current IMO compare?</h2>
+      <p class="lede">Check what your IMO gives you today. We'll show what you'd add at Fides.</p>
+      <fieldset class="cmpl">
+        <legend class="sr">What your current IMO gives you</legend>
+        <label class="cmi"><input type="checkbox" data-gain="A contract you own, and a book you can one day sell" data-short="contract ownership"><span class="cbx"><svg><use href="#i-check"/></svg></span><span class="cmt">I own my contract and can one day sell my book</span></label>
+        <label class="cmi"><input type="checkbox" data-gain="Inbound TV and social media leads, plus live transfers" data-short="inbound leads"><span class="cbx"><svg><use href="#i-check"/></svg></span><span class="cmt">My IMO provides inbound leads</span></label>
+        <label class="cmi"><input type="checkbox" data-gain="CRM and dialer included with weekly lead campaigns" data-short="an included CRM and dialer"><span class="cbx"><svg><use href="#i-check"/></svg></span><span class="cmt">A CRM and dialer come included with my leads</span></label>
+        <label class="cmi"><input type="checkbox" data-gain="Contract levels and pay in writing before you sign" data-short="contract levels and pay in writing"><span class="cbx"><svg><use href="#i-check"/></svg></span><span class="cmt">I saw my contract levels and pay in writing before I signed</span></label>
+        <label class="cmi"><input type="checkbox" data-gain="15 carrier partners, from Allianz to Nationwide" data-short="a 15-carrier lineup"><span class="cbx"><svg><use href="#i-check"/></svg></span><span class="cmt">I can write with 15 or more carriers</span></label>
+        <label class="cmi"><input type="checkbox" data-gain="Weekly training and a field trainer beside you" data-short="weekly training and a field trainer"><span class="cbx"><svg><use href="#i-check"/></svg></span><span class="cmt">I get weekly training and a field trainer</span></label>
+        <label class="cmi"><input type="checkbox" data-gain="PaceLedger, which counts your activity for you" data-short="an app that tracks my activity"><span class="cbx"><svg><use href="#i-check"/></svg></span><span class="cmt">An app tracks my activity automatically</span></label>
+        <label class="cmi"><input type="checkbox" data-gain="A path to open your own agency under Fides" data-short="a path to my own agency"><span class="cbx"><svg><use href="#i-check"/></svg></span><span class="cmt">I have a path to open my own agency</span></label>
+      </fieldset>
+    </div>
+    <aside class="cmpr" aria-labelledby="cmp-head">
+      <div class="score">
+        <div><small>Your IMO</small><b id="cmp-you">0 of 8</b><div class="meter"><i id="cmp-bar"></i></div></div>
+        <div class="fz"><small>Fides</small><b>8 of 8</b><div class="meter"><i></i></div></div>
+      </div>
+      <p class="cmh" id="cmp-head" aria-live="polite">Check the boxes to see how it adds up.</p>
+      <ul class="gain" id="cmp-gain" aria-live="polite"></ul>
+      <a class="btn btn-a" href="#apply" id="cmp-cta">Talk to us about switching</a>
+      <p class="cmn">This compares features, not pay. Contract levels and compensation are shown in writing on your first call.</p>
+    </aside>
+  </div>
+</section>
+
 <section class="band sur" id="about" aria-labelledby="aboutt">
   <div class="wrap agrid">
     <div class="fcard">
@@ -410,45 +265,35 @@ p{margin:0}a{color:inherit}
   </div>
 </section>
 
-<style>
-.route{list-style:none;padding:0;margin:52px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}
-.st{position:relative}
-.st:not(:last-child)::before{content:"";position:absolute;left:38px;top:59px;width:calc(100% + 24px - 38px);height:2px;background:linear-gradient(90deg,#c8973f,#e3c172)}
-.tag{height:40px}
-.tag a{display:inline-flex;align-items:center;min-height:30px;background:#0a1a35;color:#efe7d6;font-size:13px;font-weight:600;padding:0 11px;border-radius:6px;text-decoration:none;white-space:nowrap}
-.tag a:hover{background:#13284d}
-.dot{width:38px;height:38px;border-radius:50%;border:2px solid #c8973f;background:var(--bg);display:grid;place-items:center;position:relative;z-index:1;font:600 16px/1 Newsreader,Georgia,serif;color:var(--lapt)}
-.st:last-child .dot{background:linear-gradient(180deg,#f1d58a,#c8973f);color:#0a1a35;border-color:#b3842f}
-.st h3{margin-top:18px}
-.st p{margin-top:8px;font-size:16px;color:var(--mute)}
-@media(max-width:900px){.route{grid-template-columns:minmax(0,1fr);gap:0}.st{padding:0 0 32px 58px}.st:not(:last-child)::before{left:18px;top:20px;width:2px;height:100%;background:#c8973f}.dot{position:absolute;left:0;top:0}.tag{height:auto;margin-bottom:8px}.tag:empty{display:none}.st h3{margin-top:4px}}
-</style>
 <section class="band" id="path" aria-labelledby="patht">
   <div class="wrap">
     <h2 id="patht">The Fides path, from license to your own agency</h2>
     <p class="lede">Simple steps any leader can teach and any agent can repeat. Start wherever you are today.</p>
     <ol class="route">
-      <li class="st"><div class="tag"><a href="#apply" data-interest="new">New? Start here</a></div><span class="dot">1</span><h3>Get licensed</h3><p>We guide you through pre-licensing, the state exam, your NPN and E&amp;O, and you start learning the business while you study.</p></li>
+      <li class="st"><div class="tag"><a href="get-licensed.html">New? Start here</a></div><span class="dot">1</span><h3>Get licensed</h3><p>We guide you through pre-licensing, the state exam, your NPN and E&amp;O, and you start learning the business while you study.</p></li>
       <li class="st"><div class="tag"><a href="#apply" data-interest="agent">Licensed? Start here</a></div><span class="dot">2</span><h3>Get contracted</h3><p>Sign one producer agreement. Our contracting team prepares your carrier appointments, and you review before anything is submitted.</p></li>
-      <li class="st"><div class="tag"></div><span class="dot">3</span><h3>Get productive</h3><p>Your first 30 days: build your top 25 list, work your inbound leads, set your first 10 appointments, and learn illustrations and app submission with a field trainer.</p></li>
-      <li class="st"><div class="tag"><a href="#apply" data-interest="builder">Leading a team? Start here</a></div><span class="dot">4</span><h3>Build your team</h3><p>Share your recruit link, train people the way you were trained, and get promoted on results the app records.</p></li>
+      <li class="st"><div class="tag"></div><span class="dot">3</span><h3>Get productive</h3><p>Your first 30 days: build your top 25 list, work your inbound leads, set your first 10 appointments, and learn illustrations and app submission with a field trainer. <a class="more" href="#first30">See the first 30 days</a></p></li>
+      <li class="st"><div class="tag"><a href="agency-builders.html">Leading a team? Start here</a></div><span class="dot">4</span><h3>Build your team</h3><p>Share your recruit link, train people the way you were trained, and get promoted on results the app records.</p></li>
       <li class="st"><div class="tag"></div><span class="dot">5</span><h3>Own your agency</h3><p>Open your own agency entity under Fides, with contracts, compliance and technology already running.</p></li>
     </ol>
   </div>
 </section>
 
-<style>
-.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:44px}
-.pc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;display:grid;align-content:start;gap:12px;transition:transform .2s,box-shadow .2s,border-color .2s}
-.pc:hover{transform:translateY(-3px);border-color:#c8973f;box-shadow:0 24px 40px -28px rgba(10,26,53,.45)}
-.pc h3{font-size:24px;margin-top:6px}
-.pc p{color:var(--mute);font-size:16px}
-.pc .for{font-size:14.5px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px;margin-top:4px}
-.pc .for b{color:var(--ink);font-weight:600}
-.pnote{margin-top:20px;font-size:14px;color:var(--mute)}
-@media(max-width:900px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.pgrid{grid-template-columns:minmax(0,1fr);gap:14px}.pc{grid-template-columns:44px minmax(0,1fr);gap:8px 14px;padding:20px}.pc .ic{width:44px;height:44px}.pc h3{margin:0;align-self:center;font-size:21px}.pc p{grid-column:1/-1}}
-</style>
+<section class="band navy" id="first30" aria-labelledby="f30t">
+  <div class="wrap">
+    <h2 id="f30t">Your first 30 days at Fides</h2>
+    <p class="lede">A simple plan every new agent follows, with a field trainer beside you and PaceLedger tracking it from day one.</p>
+    <ol class="wk">
+      <li><span class="wkn">Week 1</span><h3>Get set up</h3><ul><li>Start your contracting paperwork</li><li>PaceLedger set up on day one</li><li>Meet your field trainer</li><li>Build your top 25 list</li></ul></li>
+      <li><span class="wkn">Week 2</span><h3>Learn the shelf</h3><ul><li>Weekly training starts</li><li>Learn term, final expense, IUL and annuity basics</li><li>Learn to run illustrations</li><li>Practice your presentation with your trainer</li></ul></li>
+      <li><span class="wkn">Week 3</span><h3>Get in the field</h3><ul><li>Start on inbound leads and your top 25</li><li>Set your first 10 appointments</li><li>Sit in on appointments with your trainer</li></ul></li>
+      <li><span class="wkn">Week 4</span><h3>Write business</h3><ul><li>Run your own appointments with your trainer nearby</li><li>Submit applications in the app</li><li>Your first wins, recognized by the team</li></ul></li>
+    </ol>
+    <p class="wknote">Carrier appointments take different amounts of time by carrier and state, so your trainer plans your first weeks around them. Getting licensed? Your 30 days start when your license is issued, and you can start learning while you study.</p>
+    <div class="f30cta"><a class="btn btn-a" href="#apply">Start your first 30 days</a><a class="btn btn-o" href="get-licensed.html">Not licensed yet?</a></div>
+  </div>
+</section>
+
 <section class="band sur" id="products" aria-labelledby="prodt">
   <div class="wrap">
     <h2 id="prodt">A full shelf, so the plan fits the family</h2>
@@ -465,29 +310,6 @@ p{margin:0}a{color:inherit}
   </div>
 </section>
 
-<style>
-.tgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);grid-template-areas:"t p" "f p";grid-template-rows:auto 1fr;column-gap:clamp(32px,5vw,88px)}
-.tgrid>.tt{grid-area:t}.tgrid>.feats{grid-area:f;align-self:start}.tgrid>.pwrap{grid-area:p;align-self:center}
-.feats{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 32px}
-.feats li{border-top:1px solid rgba(200,151,63,.35);padding-top:14px}
-.feats b{display:block;font-weight:600}
-.feats span{display:block;margin-top:4px;color:rgba(247,242,231,.8);font-size:15.5px}
-.phone{width:min(100%,316px);margin-inline:auto;aspect-ratio:9/19;background:#050b18;border-radius:46px;padding:11px;box-shadow:inset 0 0 0 1.5px rgba(200,151,63,.5),0 34px 60px -24px rgba(0,0,0,.6)}
-.scr{height:100%;border-radius:36px;background:#f8f5ee;color:#0c1a33;overflow:hidden;display:flex;flex-direction:column;gap:10px;padding:0 12px 10px;font-size:13px;line-height:1.4}
-.sb{display:flex;justify-content:space-between;align-items:center;padding:12px 10px 0;font-weight:600}
-.sb i{display:block;width:44px;height:12px;border-radius:6px;background:#0c1a33;opacity:.85}
-.ah small{display:block;color:#5b6684}.ah b{font:600 21px/1.15 Newsreader,Georgia,serif;letter-spacing:-.01em}
-.card{background:#fff;border-radius:16px;padding:12px;box-shadow:0 1px 2px rgba(15,23,48,.08)}
-.card small{display:block;font-weight:600;color:#8a5f1c;margin-bottom:6px}
-.prow2{display:flex;justify-content:space-between;gap:8px;padding:3px 0}.prow2 b{white-space:nowrap}
-.bar{height:7px;border-radius:4px;background:#ece5d6;margin:2px 0 6px}.bar i{display:block;height:100%;width:70%;border-radius:4px;background:linear-gradient(90deg,#b3842f,#e3c172)}
-.card ul{margin:0;padding-left:16px}
-.win p span{display:block;color:#5b6684}
-.tabs{margin-top:auto;display:flex;justify-content:space-around;border-top:1px solid #e6dfcf;padding-top:9px;color:#5b6684}.tabs .on{color:#13284d;font-weight:600}
-.pnote2{text-align:center;font-size:13px;color:rgba(247,242,231,.7);margin-top:12px}
-@media(max-width:820px){.tgrid{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "p" "f"}.pwrap{margin-top:32px}}
-@media(max-width:520px){.feats{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section class="band navy" id="tech" aria-labelledby="techt">
   <div class="wrap tgrid">
     <div class="tt">
@@ -524,21 +346,13 @@ p{margin:0}a{color:inherit}
   </div>
 </section>
 
-<style>
-.qa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 40px;margin-top:44px}
-.qa div{border-top:2px solid #c8973f;padding-top:16px}
-.qa h3{font-size:21px}
-.qa p{margin-top:10px;color:var(--mute);font-size:16px}
-@media(max-width:900px){.qa{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.qa{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section class="band" id="faq" aria-labelledby="faqt">
   <div class="wrap">
     <h2 id="faqt">Questions agents ask us first</h2>
     <div class="qa">
-      <div><h3>Do I need a license to start?</h3><p>No. Many agents start unlicensed. We guide you through pre-licensing and the state exam, and you can learn the business while you study.</p></div>
-      <div><h3>I'm contracted somewhere else. Can I join?</h3><p>Usually, yes. Some carriers require a release from your current upline before a contract can move. We'll review your situation on the first call and map the cleanest path.</p></div>
-      <div><h3>Which carriers will I be contracted with?</h3><p>Fides works with 15 carriers and platforms, including Allianz, Nationwide, Athene, Corebridge and F&amp;G. We'll walk you through the full list and your contract levels before you sign anything.</p></div>
+      <div><h3>Do I need a license to start?</h3><p>No. Many agents start unlicensed. We guide you through pre-licensing and the state exam, and you can learn the business while you study. <a class="more" href="get-licensed.html">How to get licensed</a></p></div>
+      <div><h3>I'm contracted somewhere else. Can I join?</h3><p>Usually, yes. Some carriers require a release from your current upline before a contract can move. We'll review your situation on the first call and map the cleanest path. <a class="more" href="#compare">Compare your IMO</a></p></div>
+      <div><h3>Which carriers will I be contracted with?</h3><p>Fides works with 15 carriers and platforms, including Allianz, Nationwide, Athene, Corebridge and F&amp;G. We'll walk you through the full list and your contract levels before you sign anything. <a class="more" href="carriers.html">See every carrier</a></p></div>
       <div><h3>Is this full-time or part-time?</h3><p>Either. Many agents start part-time and go full-time as their business grows. Results depend on your effort, and no income is guaranteed.</p></div>
       <div><h3>Do you provide leads?</h3><p>Yes. Fides has its own inbound lead program: TV and social media leads, screened leads, live transfers, and full weekly campaigns with a CRM and dialer included. We'll walk you through pricing and how it works on your first call.</p></div>
       <div><h3>Do I own my contract?</h3><p>Yes. At Fides you own your contract, so the business you build stays yours to grow, keep earning from, or one day sell. As your team grows, you can open your own agency under Fides too.</p></div>
@@ -546,44 +360,18 @@ p{margin:0}a{color:inherit}
   </div>
 </section>
 
-<style>
-.cgrid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px);align-items:start}
-.next{list-style:none;counter-reset:n;padding:0;margin:30px 0 0;display:grid;gap:18px}
-.next li{display:grid;grid-template-columns:38px minmax(0,1fr);gap:14px}
-.next li::before{counter-increment:n;content:counter(n);width:38px;height:38px;border-radius:50%;border:1.5px solid #c8973f;color:#e3c172;display:grid;place-items:center;font:600 17px/1 Newsreader,Georgia,serif}
-.next b{display:block}.next span{color:rgba(247,242,231,.78);font-size:16px}
-.reach{margin-top:32px;padding-top:24px;border-top:1px solid rgba(200,151,63,.35);display:grid;gap:4px}
-.reach a{font-weight:600;color:#e3c172;text-decoration:none;overflow-wrap:anywhere}.reach a:hover{text-decoration:underline}
-.reach small{font-size:13px;color:rgba(247,242,231,.65)}
-.form{background:var(--card);color:var(--ink);border-radius:22px;padding:clamp(22px,3vw,38px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6);border-top:3px solid #c8973f}
-.form h3{grid-column:1/-1;font-size:26px}
-.fld{display:grid;gap:6px;align-content:start}
-.full,.form fieldset,.form .ok,.form .msg,.form .btn{grid-column:1/-1}
-.fld label,.form legend{font-size:15px;font-weight:600}
-.form input,.form select,.form textarea{font:inherit;font-size:16px}
-.form input[type=text],.form input[type=email],.form input[type=tel],.form select,.form textarea{width:100%;min-height:48px;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
-.form textarea{min-height:96px;resize:vertical}
-.form input:focus,.form select:focus,.form textarea:focus{border-color:#c8973f}
-.form fieldset{border:0;padding:0;margin:0}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.chips label{position:relative}
-.chips input{position:absolute;opacity:0;width:1px;height:1px}
-.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:999px;cursor:pointer;font-size:15px}
-.chips input:checked+span{background:#0a1a35;border-color:#0a1a35;color:#efe7d6}
-.chips input:focus-visible+span{outline:3px solid #c8973f;outline-offset:2px}
-.ok{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;font-size:14px;color:var(--mute);line-height:1.5}
-.ok input{width:20px;height:20px;margin:2px 0 0;accent-color:#13284d}
-.form .btn{justify-self:start;border:0}
-.form .btn:disabled{opacity:.6;cursor:wait}
-.msg{font-size:15px;color:var(--mute)}.msg.err{color:light-dark(#b3261e,#ff8a80)}
-.fe{font-size:13.5px;line-height:1.35;color:light-dark(#b3261e,#ff8a80)}.fe:empty{display:none}.form .fe.full{grid-column:1/-1;margin-top:-10px;padding-left:32px}
-.form [aria-invalid=true]{border-color:light-dark(#b3261e,#ff8a80)!important}
-.ok a{color:inherit;text-decoration:underline;text-underline-offset:2px}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.done{grid-template-columns:minmax(0,1fr)}.done p{color:var(--mute)}
-@media(max-width:860px){.cgrid{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.form .fld:not(.half){grid-column:1/-1}.form .btn{justify-self:stretch}}
-</style>
+<section class="band sur" id="start" aria-labelledby="startt">
+  <div class="wrap">
+    <h2 id="startt">Start where you are</h2>
+    <p class="lede">New to insurance, already licensed or leading a team, there's a clear first step.</p>
+    <div class="sgrid">
+      <a class="scard" href="get-licensed.html"><span class="ic"><svg><use href="#i-cap"/></svg></span><h3>Not licensed yet?</h3><p>See how getting your life insurance license works, step by step, and how Fides helps you through it.</p><span class="more">Get licensed →</span></a>
+      <a class="scard" href="carriers.html"><span class="ic"><svg><use href="#i-bank"/></svg></span><h3>Already licensed?</h3><p>See the 15 carriers and platforms Fides works with, and what you can write with each one.</p><span class="more">See our carriers →</span></a>
+      <a class="scard" href="agency-builders.html"><span class="ic"><svg><use href="#i-grow"/></svg></span><h3>Leading a team?</h3><p>Bring your team to a contract you own, with leads, training and PaceLedger to run it.</p><span class="more">For agency builders →</span></a>
+    </div>
+  </div>
+</section>
+
 <section class="band navy" id="apply" aria-labelledby="applyt">
   <div class="wrap cgrid">
     <div>
@@ -600,15 +388,15 @@ p{margin:0}a{color:inherit}
       </div>
     </div>
     <div>
-      <form class="form" id="lead" novalidate>
+      <form class="form" id="lead" data-kind="application" novalidate>
         <h3>Apply to join Fides</h3>
-        <div class="fld half"><label for="f-first">First name</label><input type="text" id="f-first" name="first" autocomplete="given-name" required aria-describedby="e-first"><small class="fe" id="e-first"></small></div>
-        <div class="fld half"><label for="f-last">Last name</label><input type="text" id="f-last" name="last" autocomplete="family-name" required aria-describedby="e-last"><small class="fe" id="e-last"></small></div>
-        <div class="fld"><label for="f-email">Email</label><input type="email" id="f-email" name="email" autocomplete="email" inputmode="email" required aria-describedby="e-email"><small class="fe" id="e-email"></small></div>
-        <div class="fld"><label for="f-phone">Mobile phone</label><input type="tel" id="f-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="(555) 555-5555" required aria-describedby="e-phone"><small class="fe" id="e-phone"></small></div>
-        <div class="fld"><label for="f-state">State</label><select id="f-state" name="state" required aria-describedby="e-state"><option value="">Select your state</option></select><small class="fe" id="e-state"></small></div>
+        <div class="fld half"><label for="f-first">First name</label><input type="text" id="f-first" data-msg="Enter your first name." name="first" autocomplete="given-name" required aria-describedby="e-first"><small class="fe" id="e-first"></small></div>
+        <div class="fld half"><label for="f-last">Last name</label><input type="text" id="f-last" data-msg="Enter your last name." name="last" autocomplete="family-name" required aria-describedby="e-last"><small class="fe" id="e-last"></small></div>
+        <div class="fld"><label for="f-email">Email</label><input type="email" id="f-email" data-msg="Enter a valid email address." name="email" autocomplete="email" inputmode="email" required aria-describedby="e-email"><small class="fe" id="e-email"></small></div>
+        <div class="fld"><label for="f-phone">Mobile phone</label><input type="tel" id="f-phone" data-msg="Enter a 10-digit mobile number." name="phone" autocomplete="tel" inputmode="tel" placeholder="(555) 555-5555" required aria-describedby="e-phone"><small class="fe" id="e-phone"></small></div>
+        <div class="fld"><label for="f-state">State</label><select id="f-state" data-states data-msg="Choose your state." name="state" required aria-describedby="e-state"><option value="">Select your state</option></select><small class="fe" id="e-state"></small></div>
         <div class="fld"><label for="f-license">License status</label>
-          <select id="f-license" name="license" required aria-describedby="e-license">
+          <select id="f-license" data-msg="Choose your license status." name="license" required aria-describedby="e-license">
             <option value="">Select one</option>
             <option>Not licensed yet</option>
             <option>Studying for the exam</option>
@@ -625,14 +413,14 @@ p{margin:0}a{color:inherit}
         </fieldset>
         <div class="fld full"><label for="f-msg">Anything we should know? <span style="font-weight:400;color:var(--mute)">(optional)</span></label><textarea id="f-msg" name="msg"></textarea></div>
         <div class="hp" aria-hidden="true"><label for="f-website">Website</label><input type="text" id="f-website" name="website" tabindex="-1" autocomplete="off"></div>
-        <label class="ok" for="f-consent"><input type="checkbox" id="f-consent" name="consent" required aria-describedby="e-consent"><span>I agree that Fides Insurance Group may contact me at the phone number and email above by call, text or email, including by automated means. Consent is not a condition of joining. Message and data rates may apply; reply STOP to opt out. See our <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
+        <label class="ok" for="f-consent"><input type="checkbox" id="f-consent" data-msg="Check this box so we can contact you about your application." name="consent" required aria-describedby="e-consent"><span>I agree that Fides Insurance Group may contact me at the phone number and email above by call, text or email, including by automated means. Consent is not a condition of joining. Message and data rates may apply; reply STOP to opt out. See our <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
         <small class="fe full" id="e-consent"></small>
         <button class="btn btn-a" type="submit" id="f-submit">Submit application</button>
         <p class="msg" id="formmsg" aria-live="polite"></p>
       </form>
       <div class="form done" id="done" hidden tabindex="-1">
         <h3>Thank you. We'll be in touch.</h3>
-        <p>A Fides leader will reach out at the number and email you gave us. In the meantime, see the <a href="#path">Fides path</a>.</p>
+        <p>A Fides leader will reach out at the number and email you gave us. In the meantime, see <a href="#first30">your first 30 days</a>.</p>
       </div>
     </div>
   </div>
@@ -640,18 +428,6 @@ p{margin:0}a{color:inherit}
 
 </main>
 
-<style>
-.foot{background:var(--navyd);color:rgba(247,242,231,.82);font-size:15px;border-top:1px solid rgba(200,151,63,.3);padding-bottom:clamp(28px,4vw,48px)}
-.legal a{text-decoration:underline;text-underline-offset:3px}
-.fg{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:32px}
-.foot p.about{margin-top:16px;max-width:40ch}
-.foot h4{margin:0 0 12px;font:600 13px/1 Cinzel,Georgia,serif;letter-spacing:.14em;text-transform:uppercase;color:#e3c172}
-.foot ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
-.foot a{text-decoration:none;overflow-wrap:anywhere}.foot a:hover{color:#e3c172}
-.legal{margin-top:48px;padding-top:24px;border-top:1px solid rgba(200,151,63,.25);font-size:13.5px;color:rgba(247,242,231,.66);display:grid;gap:10px}
-@media(max-width:860px){.fg{grid-template-columns:repeat(3,minmax(0,1fr))}.fg>div:first-child{grid-column:1/-1}}
-@media(max-width:480px){.fg{grid-template-columns:repeat(2,minmax(0,1fr))}.fg>div:last-child{grid-column:1/-1}}
-</style>
 <footer class="band foot">
   <div class="wrap">
     <div class="fg">
@@ -659,8 +435,8 @@ p{margin:0}a{color:inherit}
         <a class="brand" href="#top" aria-label="Fides Insurance Group, home"><svg class="bdg" viewBox="0 0 200 200" width="52" height="52" aria-hidden="true"><use href="#badge"/></svg><span class="wm"><b>FIDES</b><small>Insurance Group</small></span></a>
         <p class="about">Fides Insurance Group (FIG) is an independent marketing organization and life insurance brokerage for agents and agency builders. Built on trust and good faith.</p>
       </div>
-      <div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#why">Why Fides</a></li><li><a href="#own">Ownership</a></li><li><a href="#faq">FAQ</a></li><li><a href="privacy.html">Privacy policy</a></li></ul></div>
-      <div><h4>Agents</h4><ul><li><a href="#apply">Apply now</a></li><li><a href="https://big-pace-ledger.com">Agent login</a></li><li><a href="#path">The path</a></li><li><a href="#products">Products</a></li><li><a href="#tech">Technology</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#why">Why Fides</a></li><li><a href="#own">Ownership</a></li><li><a href="#compare">Compare your IMO</a></li><li><a href="#faq">FAQ</a></li><li><a href="privacy.html">Privacy policy</a></li></ul></div>
+      <div><h4>Agents</h4><ul><li><a href="#apply">Apply now</a></li><li><a href="get-licensed.html">Get licensed</a></li><li><a href="carriers.html">Carriers</a></li><li><a href="agency-builders.html">Agency builders</a></li><li><a href="#first30">First 30 days</a></li><li><a href="https://big-pace-ledger.com">Agent login</a></li></ul></div>
       <div><h4>Contact</h4><ul><li><a href="mailto:info@fidesinsurancegroup.com">info@fidesinsurancegroup.com</a></li><li><a href="tel:+19105085209">(910) 508-5209</a></li></ul></div>
     </div>
     <div class="legal">
@@ -671,105 +447,6 @@ p{margin:0}a{color:inherit}
   </div>
 </footer>
 
-<script>
-{
-  /* Lead form: paste your Supabase Project URL and publishable key (sb_publishable_...) or legacy anon key to go live. Never the secret key. */
-  const SUPABASE_URL = "https://wzpbrznvrqaupuiedkpa.supabase.co";
-  const SUPABASE_ANON_KEY = "sb_publishable_rjIsDkhRvUYo-9Dwh3Tiwg_6x6AeJ2O";
-  /* Web3Forms emails every application to the inbox set on web3forms.com. */
-  const WEB3FORMS_KEY = "37275468-697a-49c0-83ed-c0db1ea89fdb";
-  const INTEREST = { new: "Getting started", agent: "Getting contracted", builder: "Building an agency" };
-
-  const states = "AL Alabama|AK Alaska|AZ Arizona|AR Arkansas|CA California|CO Colorado|CT Connecticut|DE Delaware|DC District of Columbia|FL Florida|GA Georgia|HI Hawaii|ID Idaho|IL Illinois|IN Indiana|IA Iowa|KS Kansas|KY Kentucky|LA Louisiana|ME Maine|MD Maryland|MA Massachusetts|MI Michigan|MN Minnesota|MS Mississippi|MO Missouri|MT Montana|NE Nebraska|NV Nevada|NH New Hampshire|NJ New Jersey|NM New Mexico|NY New York|NC North Carolina|ND North Dakota|OH Ohio|OK Oklahoma|OR Oregon|PA Pennsylvania|RI Rhode Island|SC South Carolina|SD South Dakota|TN Tennessee|TX Texas|UT Utah|VT Vermont|VA Virginia|WA Washington|WV West Virginia|WI Wisconsin|WY Wyoming".split('|');
-  const sel = document.getElementById('f-state');
-  sel.insertAdjacentHTML('beforeend', states.map(s => `<option value="${s.slice(0, 2)}">${s.slice(3)}</option>`).join(''));
-
-  document.querySelectorAll('[data-interest]').forEach(a => a.addEventListener('click', () => {
-    const r = document.querySelector(`input[name="interest"][value="${a.dataset.interest}"]`);
-    if (r) r.checked = true;
-  }));
-
-  const form = document.getElementById('lead');
-  const msg = document.getElementById('formmsg');
-  const btn = document.getElementById('f-submit');
-  const done = document.getElementById('done');
-  const say = (t, err) => { msg.textContent = t; msg.classList.toggle('err', !!err); };
-
-  const rules = [
-    ['f-first', el => el.value.trim() ? '' : 'Enter your first name.'],
-    ['f-last', el => el.value.trim() ? '' : 'Enter your last name.'],
-    ['f-email', el => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(el.value.trim()) ? '' : 'Enter a valid email address.'],
-    ['f-phone', el => el.value.replace(/\D/g, '').replace(/^1(?=\d{10}$)/, '').length === 10 ? '' : 'Enter a 10-digit mobile number.'],
-    ['f-state', el => el.value ? '' : 'Choose your state.'],
-    ['f-license', el => el.value ? '' : 'Choose your license status.'],
-    ['f-consent', el => el.checked ? '' : 'Check this box so we can contact you about your application.']
-  ];
-  const check = (id, fn) => { const el = document.getElementById(id), m = fn(el); document.getElementById('e-' + id.slice(2)).textContent = m; el.setAttribute('aria-invalid', m ? 'true' : 'false'); return !m; };
-  const validate = () => { let first = null; rules.forEach(([id, fn]) => { if (!check(id, fn) && !first) first = document.getElementById(id); }); if (first) first.focus(); return !first; };
-  rules.forEach(([id, fn]) => { const el = document.getElementById(id); el.addEventListener(el.tagName === 'SELECT' || el.type === 'checkbox' ? 'change' : 'blur', () => { if (el.type === 'checkbox' || el.value || el.getAttribute('aria-invalid') === 'true') check(id, fn); }); });
-  const phone = document.getElementById('f-phone');
-  phone.addEventListener('input', () => {
-    let d = phone.value.replace(/\D/g, '');
-    if (d.length === 11 && d[0] === '1') d = d.slice(1);
-    d = d.slice(0, 10);
-    phone.value = d.length > 6 ? `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}` : d.length > 3 ? `(${d.slice(0, 3)}) ${d.slice(3)}` : d;
-  });
-
-  form.addEventListener('submit', async e => {
-    e.preventDefault();
-    if (!validate()) { say('Please fix the highlighted fields.', true); return; }
-    const d = Object.fromEntries(new FormData(form));
-    if (d.website) { form.hidden = true; done.hidden = false; return; }
-    const row = {
-      first_name: d.first.trim(), last_name: d.last.trim(), email: d.email.trim(), phone: d.phone.trim(),
-      state: d.state, license_status: d.license, interest: d.interest || null,
-      message: (d.msg || '').trim() || null, consent: d.consent === 'on'
-    };
-    btn.disabled = true; btn.textContent = 'Sending…'; say('');
-    const toSupabase = SUPABASE_URL && SUPABASE_ANON_KEY ? fetch(`${SUPABASE_URL}/rest/v1/fides_leads`, {
-      method: 'POST',
-      headers: Object.assign({ apikey: SUPABASE_ANON_KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, SUPABASE_ANON_KEY.startsWith('sb_') ? {} : { Authorization: `Bearer ${SUPABASE_ANON_KEY}` }),
-      body: JSON.stringify(row)
-    }).then(r => { if (!r.ok) throw new Error('supabase ' + r.status); }) : Promise.reject(new Error('supabase not set'));
-    const toEmail = WEB3FORMS_KEY ? fetch('https://api.web3forms.com/submit', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({
-        access_key: WEB3FORMS_KEY,
-        subject: `New Fides application: ${row.first_name} ${row.last_name} (${row.state})`,
-        from_name: 'Fides website',
-        replyto: row.email,
-        'Name': `${row.first_name} ${row.last_name}`,
-        'Email': row.email,
-        'Mobile phone': row.phone,
-        'State': row.state,
-        'License status': row.license_status,
-        'Interested in': INTEREST[row.interest] || 'Not specified',
-        'Message': row.message || '(none)',
-        'Consent to calls, texts and emails': row.consent ? 'Yes' : 'No'
-      })
-    }).then(r => r.json()).then(j => { if (!j.success) throw new Error('web3forms ' + (j.message || 'failed')); }) : Promise.reject(new Error('web3forms not set'));
-    const results = await Promise.allSettled([toSupabase, toEmail]);
-    if (results.some(x => x.status === 'fulfilled')) {
-      form.hidden = true; done.hidden = false; done.focus();
-    } else {
-      say('Something went wrong and your application was not sent. Please try again, call (910) 508-5209 or email info@fidesinsurancegroup.com.', true);
-      btn.disabled = false; btn.textContent = 'Submit application';
-    }
-  });
-
-  const hdr = document.getElementById('hdr'), mbtn = document.getElementById('mbtn');
-  const setMenu = o => { hdr.classList.toggle('open', o); mbtn.setAttribute('aria-expanded', String(o)); mbtn.setAttribute('aria-label', o ? 'Close menu' : 'Open menu'); };
-  mbtn.addEventListener('click', () => setMenu(!hdr.classList.contains('open')));
-  document.getElementById('menu').addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
-
-  const trk = document.getElementById('trk'), mqb = document.getElementById('mqb');
-  if (trk) [...trk.children].forEach(li => { const c = li.cloneNode(true); c.setAttribute('aria-hidden', 'true'); const im = c.querySelector('img'); if (im) im.alt = ''; trk.appendChild(c); });
-  if (mqb) mqb.addEventListener('click', () => { const p = trk.classList.toggle('paused'); mqb.setAttribute('aria-pressed', String(p)); mqb.textContent = p ? 'Play' : 'Pause'; });
-
-  document.getElementById('yr').textContent = String(new Date().getFullYear());
-}
-</script>
+<script src="site.js"></script>
 </body>
 </html>
