@@ -418,3 +418,18 @@ p{margin:0}a{color:inherit}
 .fc-form .msg{font-size:13.5px}
 @media(max-width:600px){.fc-open{width:56px;padding:0;justify-content:center}.fc-open span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}.fc-panel{left:8px;right:8px;bottom:8px;width:auto;height:min(80svh,620px)}}
 @media print{.fc-open,.fc-panel{display:none!important}}
+
+/* ---------- Articles (agent resources) ---------- */
+.prose{max-width:72ch;margin-inline:auto}
+.prose>p,.prose li{font-size:18px;line-height:1.7}
+.prose>p+p{margin-top:18px}
+.prose h2{font-size:clamp(26px,2.6vw,32px);margin:44px 0 14px}
+.prose ul{padding-left:1.2em;margin:16px 0}.prose ul li+li{margin-top:8px}
+.prose a{color:var(--lapt);font-weight:600}
+.prose strong{font-weight:600}
+.qlist{list-style:none;counter-reset:q;padding:0;margin:32px 0 0;display:grid;gap:22px}
+.qlist li{counter-increment:q;position:relative;padding:0 0 20px 58px;border-bottom:1px solid var(--line)}
+.qlist li::before{content:counter(q);position:absolute;left:0;top:-2px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font:600 17px/1 Newsreader,Georgia,serif;color:#0a1a35;background:linear-gradient(135deg,#f3d98b,#c8973f)}
+.qlist h3{font-size:22px}.qlist p{margin-top:6px;color:var(--mute);font-size:16.5px}
+.rel{margin-top:56px;padding:26px 28px;border:1px solid var(--line);border-radius:18px;background:var(--sur)}
+.rel h2{font-size:22px;margin:0 0 10px}.rel ul{margin:0}

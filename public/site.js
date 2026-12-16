@@ -15,8 +15,57 @@
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* PaceLedger endpoint that files applications in the Fides recruiting pipeline. Empty until it is live. */
+  const PACELEDGER_APPLY_URL = '';
+
+  /* ---------- Recruit links: ?ref=CODE credits the agent who shared the link ----------
+     Saved for 90 days so it still counts if the visitor comes back later. A newer link wins. */
+  const ATTR_KEY = 'fides_attr', ATTR_DAYS = 90;
+  const attribution = (() => {
+    const clean = (v, re, n) => (v && re.test(v) ? v.slice(0, n) : null);
+    let saved = null;
+    try { saved = JSON.parse(localStorage.getItem(ATTR_KEY) || 'null'); } catch (e) { /* private mode */ }
+    if (saved && Date.now() - (saved.at || 0) > ATTR_DAYS * 864e5) saved = null;
+    const q = new URLSearchParams(location.search);
+    const txt = /^[\w .\-+]{1,100}$/;
+    const now = {
+      ref: clean((q.get('ref') || '').trim(), /^[A-Za-z0-9_-]{1,40}$/, 40),
+      utm_source: clean(q.get('utm_source'), txt, 100),
+      utm_medium: clean(q.get('utm_medium'), txt, 100),
+      utm_campaign: clean(q.get('utm_campaign'), txt, 100)
+    };
+    if (now.ref || now.utm_source || now.utm_medium || now.utm_campaign) {
+      saved = Object.assign({}, now, { landing: location.pathname, at: Date.now() });
+      try { localStorage.setItem(ATTR_KEY, JSON.stringify(saved)); } catch (e) { /* private mode */ }
+    }
+    return saved || {};
+  })();
+  const attrLines = () => [
+    attribution.ref && `Referred by: ${attribution.ref}`,
+    attribution.utm_source && `Came from: ${[attribution.utm_source, attribution.utm_medium, attribution.utm_campaign].filter(Boolean).join(' / ')}`,
+    `Page: ${location.pathname}`
+  ].filter(Boolean);
+
   /* ---------- Sending: Supabase keeps a copy, Web3Forms sends the email. Success if either works. ---------- */
   const sendLead = (row, fields, subject) => {
+    /* Attribution rides in the message column so the Supabase copy needs no new columns. */
+    row = Object.assign({}, row, { message: [row.message, ...attrLines()].filter(Boolean).join('\n') });
+    fields = Object.assign({}, fields, {
+      'Referred by (recruit link)': attribution.ref || '(none)',
+      'Came from': attribution.utm_source ? [attribution.utm_source, attribution.utm_medium, attribution.utm_campaign].filter(Boolean).join(' / ') : '(direct)',
+      'Page': location.pathname
+    });
+    if (attribution.ref) subject += ` [ref: ${attribution.ref}]`;
+    const toPortal = PACELEDGER_APPLY_URL
+      ? fetch(PACELEDGER_APPLY_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(Object.assign({}, row, {
+            ref: attribution.ref || null, utm_source: attribution.utm_source || null, utm_medium: attribution.utm_medium || null,
+            utm_campaign: attribution.utm_campaign || null, landing_page: attribution.landing || null, page: location.pathname
+          }))
+        }).then(r => { if (!r.ok) throw new Error('paceledger ' + r.status); })
+      : Promise.reject(new Error('paceledger not set'));
     const toSupabase = SUPABASE_URL && SUPABASE_ANON_KEY
       ? fetch(`${SUPABASE_URL}/rest/v1/fides_leads`, {
           method: 'POST',
@@ -32,7 +81,7 @@
           body: JSON.stringify(Object.assign({ access_key: WEB3FORMS_KEY, subject, from_name: 'Fides website', replyto: row.email || undefined }, fields))
         }).then(r => r.json()).then(j => { if (!j.success) throw new Error('web3forms ' + (j.message || 'failed')); })
       : Promise.reject(new Error('web3forms not set'));
-    return Promise.allSettled([toSupabase, toEmail]).then(rs => rs.some(x => x.status === 'fulfilled'));
+    return Promise.allSettled([toSupabase, toEmail, toPortal]).then(rs => rs.some(x => x.status === 'fulfilled'));
   };
 
   /* ---------- Form helpers ---------- */
