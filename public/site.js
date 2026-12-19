@@ -15,8 +15,8 @@
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* PaceLedger endpoint that files applications in the Fides recruiting pipeline. Empty until it is live. */
-  const PACELEDGER_APPLY_URL = '';
+  /* PaceLedger endpoint that files applications in the Fides recruiting pipeline. Empty turns it off. */
+  const PACELEDGER_APPLY_URL = 'https://ifiqjixvvexaiooozjaa.supabase.co/functions/v1/website-application';
 
   /* ---------- Recruit links: ?ref=CODE credits the agent who shared the link ----------
      Saved for 90 days so it still counts if the visitor comes back later. A newer link wins. */
